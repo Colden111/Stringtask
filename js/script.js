@@ -82,3 +82,20 @@
 // console.log(butunHerflerBoyukdurmu("123"));
 // console.log(butunHerflerBoyukdurmu("SALAM123"));
 // // console.log(butunHerflerBoyukdurmu(""));
+
+function basHerfiniBoyut(metn) {
+  if (!metn) {
+    console.log("");
+    return "";
+  }
+
+  const netice = metn.charAt(0).toUpperCase() + metn.slice(1);
+  console.log(netice);
+  return netice;
+}
+
+basHerfiniBoyut("salam");
+basHerfiniBoyut("murad");
+basHerfiniBoyut("javascript");
+basHerfiniBoyut("SALAM");
+basHerfiniBoyut("salam dünya");
