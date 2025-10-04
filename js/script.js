@@ -66,19 +66,19 @@
 
 // console.log(removeAllExclamation("He!llo! !!FE-25"));
 
-// ----------------------------------------------------------------------------------------------
-function butunHerflerBoyukdurmu(metn) {
-  if (metn.length === 0) {
-    return false;
-  }
+// // ----------------------------------------------------------------------------------------------
+// function butunHerflerBoyukdurmu(metn) {
+//   if (metn.length === 0) {
+//     return false;
+//   }
 
-  return metn === metn.toUpperCase() && metn !== metn.toLowerCase();
-}
+//   return metn === metn.toUpperCase() && metn !== metn.toLowerCase();
+// }
 
-console.log(butunHerflerBoyukdurmu("SALAM"));
-console.log(butunHerflerBoyukdurmu("Salam"));
-console.log(butunHerflerBoyukdurmu("salam"));
-console.log(butunHerflerBoyukdurmu("HELLO WORLD"));
-console.log(butunHerflerBoyukdurmu("123"));
-console.log(butunHerflerBoyukdurmu("SALAM123"));
-console.log(butunHerflerBoyukdurmu(""));
+// console.log(butunHerflerBoyukdurmu("SALAM"));
+// console.log(butunHerflerBoyukdurmu("Salam"));
+// console.log(butunHerflerBoyukdurmu("salam"));
+// console.log(butunHerflerBoyukdurmu("HELLO WORLD"));
+// console.log(butunHerflerBoyukdurmu("123"));
+// console.log(butunHerflerBoyukdurmu("SALAM123"));
+// // console.log(butunHerflerBoyukdurmu(""));
